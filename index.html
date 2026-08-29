@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>Mario Kart World</title>
+    <style>
+        body {
+            background-color: #d18866;
+            font-family: Arial, sans-serif;
+            color: #1e293b;
+        }
+
+        h1, h2, p {
+            text-align: center;
+        }
+
+        img {
+            display: block;
+            margin: auto;
+        }
+
+        ul {
+            display: table;
+            margin: 0 auto;
+            text-align: left;
+        }
+    </style>
+
+    <script type="text/javascript">
+        // Alerta y confirmación al cargar
+        alert("¡Bienvenido al sitio oficial de Mario Kart!");
+        var listo = confirm("¿Estás listo para la carrera?");
+        if (listo === true) {
+            alert("¡3, 2, 1... GO!");
+        } else {
+            alert("Tómate tu tiempo para revisar las pistas.");
+        }
+    </script>
+</head>
+
+<body bgcolor="FEF08A">
+
+    <h1 align="center">Mario Kart World 🏎️</h1>
+
+    <p align="center">
+        Mario Kart es una de las franquicias de carreras más famosas y divertidas de Nintendo.
+        Lanzada originalmente en SNES, combina velocidad, ítems icónicos como los caparazones y pistas
+        desafiantes para competir contra tus amigos o en línea.
+    </p>
+
+    <center>
+        <img src="https://sm.ign.com/t/ign_latam/review/m/mario-kart/mario-kart-8-deluxe-review_vg8p.1280.jpg" width="300" border="2">
+        <img src="https://cdn.mos.cms.futurecdn.net/v2/t:0,l:240,cw:1440,ch:1080,q:80,w:1440/hAKtGMsugzPZ2sgyUe3TEL.jpg" width="300" border="2">
+    </center>
+    <br>
+
+    <p align="center">
+        Un momento muy importante de la saga fue el lanzamiento de Mario Kart 8 Deluxe en Nintendo Switch.
+        Este título se convirtió en el juego más vendido de la consola gracias a su increíble apartado gráfico,
+        música en vivo, mecánicas de antigravedad y una enorme cantidad de pistas DLC en el Pase de Pistas Extra.
+    </p>
+
+    <h2>Variables del Juego (JavaScript)</h2>
+    <script type="text/javascript">
+        var juego = "Mario Kart 8 Deluxe";
+        let personaje = "Mario";
+        const MAX_JUGADORES = 12;
+
+        document.write("<p align='center'><b>Juego actual:</b> " + juego + "</p>");
+        document.write("<p align='center'><b>Personaje insignia:</b> " + personaje + "</p>");
+        document.write("<p align='center'><b>Capacidad de la pista:</b> " + MAX_JUGADORES + " jugadores</p>");
+    </script>
+
+    <h2>Jugabilidad y Diversión</h2>
+    <p align="center">
+        Lo que hace único a Mario Kart es su equilibrio entre habilidad y suerte. Puedes ir en primer lugar
+        y ser golpeado por un Caparazón Azul, o ir al final y conseguir un Rayo o un Bill Bala para remontar.
+        Además, la música orquestada y los derrapes en las curvas hacen que cada carrera sea super emocionante.
+    </p>
+
+    <h1 align="center">Aquí la página oficial de Mario Kart 8 Deluxe</h1>
+    <p align="center">
+        <a href="https://mariokart8.nintendo.com" target="_blank">MarioKart8.nintendo.com</a>
+    </p><br>
+
+    <h2>Gestión de Copas (Arreglos JS)</h2>
+    <script type="text/javascript">
+        var copas = ["Copa Champiñón", "Copa Flor", "Copa Estrella", "Copa Especial"];
+        copas.push("Copa Caparazón");
+        copas.shift();
+        copas.splice(1, 1, "Copa Plátano");
+
+        document.write("<p align='center'><b>Copas disponibles en el torneo:</b> " + copas.join(" - ") + "</p>");
+    </script>
+
+    <h2>Personajes populares</h2>
+    <ul>
+        <li>Mario</li>
+        <li>Luigi</li>
+        <li>Princess Peach</li>
+        <li>Yoshi</li>
+        <li>Bowser</li>
+        <li>Donkey Kong</li>
+    </ul>
+    <br>
+
+    <h2>Copa Champiñón:</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6yhPyMb4WJf_QWU6ue6DdDZhtQiY9bJddOS4wuyoZEj6wQg2SOpgiKic&s=10" width="250" border="2">
+
+    <h2>Copa Estrella:</h2>
+    <img src="https://i.pinimg.com/736x/ac/5b/b1/ac5bb16d314755e039459d2df2df983e.jpg" width="250" border="2">
+    <br>
+
+    <marquee>🏁 Página dedicada a Mario Kart — ¡Nos vemos en la línea de meta! 🏁</marquee>
+
+</body>
+
+</html>
